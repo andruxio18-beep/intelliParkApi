@@ -1,7 +1,12 @@
-CREATE TYPE roles AS ENUM (
-  'operador',
-  'administrador',
-);
+DO $$
+BEGIN
+  CREATE TYPE roles AS ENUM (
+    'operador',
+    'administrador'
+  );
+EXCEPTION
+  WHEN duplicate_object THEN NULL;
+END $$;
 
 CREATE TABLE IF NOT EXISTS users (
   user_id SERIAL PRIMARY KEY,
