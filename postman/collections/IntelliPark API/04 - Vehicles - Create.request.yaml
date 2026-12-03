@@ -1,0 +1,22 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/api/vehicles
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"vehicle_plate\": \"WAO123\",\r
+
+    \  \"vehicle_type\": \"carro\",\r
+
+    \  \"vehicle_brand\": \"Renault\",\r
+
+    \  \"vehicle_color\": \"Gris\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_06o4}}"
+order: 4000

@@ -1,0 +1,18 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/api/auth/user-me
+method: GET
+body:
+  type: json
+  content: "{\r
+
+    \  \"user_email\": \"admin.test@intellipark.com\",\r
+
+    \  \"user_password\": \"Password123!\"\r
+
+    }"
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_044x}}"
+order: 3000

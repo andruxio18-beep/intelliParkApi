@@ -1,0 +1,17 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/api/reports/income
+method: GET
+body:
+  type: json
+  content: |-
+    {
+      "payment_parking_id": 1,
+      "payment_method": "efectivo",
+      "payment_reference": "REF-001"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_06o4}}"
+order: 9000

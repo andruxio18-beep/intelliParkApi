@@ -1,0 +1,20 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/api/auth/user-register
+method: POST
+body:
+  type: json
+  content: "{\r
+
+    \  \"user_first_name\": \"Jaimito\",\r
+
+    \  \"user_last_name\": \"Banana\",\r
+
+    \  \"user_email\": \"prueba.ev02@intellipark.com\",\r
+
+    \  \"user_password\": \"Password123!\",\r
+
+    \  \"user_role\": \"administrador\"\r
+
+    }"
+order: 1000

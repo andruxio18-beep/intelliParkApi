@@ -1,0 +1,15 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/api/reports/income?from=2026-12-31&to=2026-01-01
+method: GET
+queryParams:
+  from: 2026-12-31
+  to: 2026-01-01
+body:
+  type: json
+  content: ""
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_06o4}}"
+order: 19000

@@ -1,0 +1,17 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/api/payments
+method: POST
+body:
+  type: json
+  content: |-
+    {
+      "payment_parking_id": 1,
+      "payment_method": "efectivo",
+      "payment_reference": "REF-001"
+    }
+auth:
+  type: bearer
+  credentials:
+    token: "{{json_web_token_0d68}}"
+order: 18000

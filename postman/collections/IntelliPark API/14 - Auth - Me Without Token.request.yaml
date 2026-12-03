@@ -1,0 +1,14 @@
+$kind: http-request
+description: ""
+url: http://localhost:3000/api/auth/user-me
+method: GET
+body:
+  type: json
+  content: |-
+    {
+      "user_email": "operador.test@intellipark.com",
+      "user_password": "ClaveIncorrecta999"
+    }
+auth:
+  type: noauth
+order: 15000
